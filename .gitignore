@@ -1,1 +1,9 @@
-**/Debug/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.list
+*.map
+
+.metadata/
